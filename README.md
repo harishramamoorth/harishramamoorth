@@ -9,6 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-1E90FF?style=for-the-badge&logo=vercel&logoColor=white)](https://harishportfolio-eight.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harishramamoorthy)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harishramu9344@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp_UAE-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/971582177359)
 
 </div>
 
@@ -44,9 +45,10 @@ Full Stack Developer (MCA & B.Sc. Physics) with **2 years of commercial experien
 
 | Project | What it does | Tech | Link |
 |---|---|---|---|
+| **Business Building Company** | Website and platform that helps businesses find growth bottlenecks, solve operational challenges, and build scalable systems | JavaScript, CSS, HTML | [Live](https://www.businessbuilding.co.in/) · [Code](https://github.com/harishramamoorth/Biznex.1) |
 | **StaffIn SaaS** | Multi-tenant operations and booking platform with role-based access and queued Email/WhatsApp workflows | Next.js, TypeScript, Node.js, PostgreSQL | [Live](https://staffin.online) |
 | **IFT E-Commerce** | Live storefront and admin catalogue managing 600+ SKUs with validated checkout APIs | Next.js, Tailwind, PostgreSQL | [Live](https://iftchennai.in) |
-| **FinTax AI** | Document parsing and compliance reporting portal with token-authenticated APIs | Next.js, TypeScript, Python, PostgreSQL | [Live](https://fintaxdemo.vercel.app) |
+| **FinTax AI** | Document parsing and compliance reporting portal with token-authenticated APIs | Next.js, TypeScript, Python, PostgreSQL | [Live](https://fintax-phi.vercel.app) |
 | **E-commerce Bookstore** | Books, audiobooks, and e-books store with JWT auth, cart, orders, and Razorpay | MERN | [Code](https://github.com/harishramamoorth/E-commerce-Bookstore) |
 | **Drug Response Prediction** | ML model predicting drug response from clinical and genomic data | Python | [Code](https://github.com/harishramamoorth/Drug-response-prediction-using-patient-data) |
 
@@ -77,6 +79,18 @@ Full Stack Developer (MCA & B.Sc. Physics) with **2 years of commercial experien
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=harishramamoorth&show_icons=true&theme=tokyonight&hide_border=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harishramamoorth&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
+---
+
+### 📞 Contact
+
+| Channel | Details |
+|---|---|
+| 🇦🇪 **UAE Call** | [+971 50 620 9017](tel:+971506209017) |
+| 💬 **UAE WhatsApp** | [+971 58 217 7359](https://wa.me/971582177359) |
+| 🇮🇳 **India** | [+91 93445 08260](tel:+919344508260) |
+| ✉️ **Email** | [harishramu9344@gmail.com](mailto:harishramu9344@gmail.com) |
+| 🔗 **LinkedIn** | [linkedin.com/in/harishramamoorthy](https://linkedin.com/in/harishramamoorthy) |
 
 ---
 
